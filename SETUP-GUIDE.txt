@@ -1,0 +1,86 @@
+TRISHNA & ROHIT — WEDDING WEBSITE (v2) — SETUP GUIDE
+=====================================================
+
+WHAT CHANGED IN THIS VERSION
+  - New, more legible fonts; cleaner layout; one consistent parchment texture everywhere.
+  - Removed the "T & R" monogram and the family-blessings line from the top.
+  - Our Story: photos now in a tidy, symmetric grid; the "she was very wrong" line reads in flow.
+  - New hero line: "Nine years as buddies. A lifetime to go."
+  - Celebrations: the five invitation cards are shown exactly as your PDF (no extra captions).
+  - The four events below the cards each have a "View map" link to Google Maps.
+  - Removed the "names of those joining" field (you still capture seat counts per event).
+  - Added a floating music button (see "ADD MUSIC" below).
+
+YOUR FILES
+  - website-folder.zip  -> the website (index.html + an /assets folder of images). THIS is the one to host.
+  - Code.gs             -> the small script that saves RSVPs & wishes into your Google Sheet.
+
+------------------------------------------------------------
+ADD MUSIC   -- optional, ~1 minute
+------------------------------------------------------------
+"I Choose You" by Sheffield is a copyrighted commercial track, so it can't be
+bundled here. The site plays whatever track you drop in yourself:
+
+  1. Unzip website-folder.zip.
+  2. Get a song you have the right to use, for example this free,
+     romantic acoustic instrumental (no attribution required):
+       https://pixabay.com/music/solo-guitar-romantic-acoustic-guitar-ballad-4008/
+     (Click the green "Free Download" button on that page.)
+     -- or use your own copy of "I Choose You" if you own/license it.
+  3. Put the mp3 into the  assets  folder and name it exactly:  music.mp3
+  4. Re-zip the folder (or just upload the folder as-is in the next step).
+
+A small round music button appears at the bottom-right ONLY when music.mp3 is present.
+It also tries to start on the first tap anywhere (phone browsers require a tap first).
+If you skip this, the site simply has no music -- everything else works the same.
+
+------------------------------------------------------------
+PART A -- Collect RSVPs & wishes in a Google Sheet   (~5 minutes)
+------------------------------------------------------------
+This Google Sheet is your live "Excel" for guest management (sort, filter, download as .xlsx).
+
+  1. Open a new sheet:  https://sheets.new   -- rename it "Trishna & Rohit - Guest List".
+  2. In it, click  Extensions > Apps Script.
+  3. Delete the sample code, paste ALL of Code.gs, click save.
+  4. Click  Deploy > New deployment.
+       - gear icon > choose  Web app
+       - Execute as:      Me
+       - Who has access:  Anyone
+       - Deploy > authorize/allow (it's your own script; if warned it's "unverified",
+         choose Advanced > Go to ... (unsafe) -- this is normal for personal scripts).
+  5. Copy the Web app URL (ends in /exec).
+  6. Open  index.html  (inside the folder) in any text editor. Near the top of the <script>
+     section find:
+            GAS_URL: "PASTE_YOUR_GOOGLE_APPS_SCRIPT_URL_HERE"
+     Replace the placeholder with your URL (keep the quotes). Save.
+
+  RSVPs now land in a "RSVPs" tab, wishes in a "Wishes" tab, and the wishes wall fills in
+  automatically. For caterers/family: in the Sheet, File > Download > Microsoft Excel (.xlsx).
+
+------------------------------------------------------------
+PART B -- Put it online & get a shareable link   (~3 minutes)
+------------------------------------------------------------
+A file on your device is not a public link -- host the folder:
+
+  NETLIFY DROP (easiest, free):
+    1. Go to  https://app.netlify.com/drop
+    2. Drag in the whole  website-folder  (or the .zip -- Netlify unpacks it).
+    3. You get a public https link instantly. "Site settings" lets you rename it,
+       e.g.  trishna-rohit.netlify.app  -- share that.
+
+  Tip: finish PART A (and ADD MUSIC) BEFORE hosting, so the version you upload is complete.
+  If you host first, just re-upload after editing.
+
+  (Other free hosts that work the same way: Cloudflare Pages, GitHub Pages, Vercel.)
+
+------------------------------------------------------------
+Good to know
+------------------------------------------------------------
+  - Change the RSVP-by date: search index.html for "10 August 2026".
+  - Swap or reorder photos: replace files in /assets (story1.jpg ... story12.jpg) keeping the
+    same names, or tell me and I'll redo it.
+  - Map links use a Google Maps search for "TNGF Club House Chennai" and "Mayor Ramanathan
+    Centre Chennai". Want exact pins? Send the shared Maps links and I'll drop them in.
+  - Guests can RSVP again to update; each reply is a timestamped row -- keep the latest per person.
+
+Congratulations, and happy celebrating!

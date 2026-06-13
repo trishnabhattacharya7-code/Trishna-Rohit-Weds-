@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Trishna &amp; Rohit · 30 August 2026</title>
+<meta name="description" content="The wedding celebrations of Trishna Bhattacharya & Rohit Krishnan — Chennai, 28–30 August 2026." />
+<meta property="og:title" content="Trishna & Rohit" />
+<meta property="og:description" content="Join us for our wedding celebrations in Chennai, 28–30 August 2026." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --saffron:#E1A123; --saffron-deep:#C5841A;
+  --oxblood:#7A2A1C; --oxblood-soft:#8E3A28;
+  --gold:#B08A3E; --gold-light:#CDA95F;
+  --parch:#F1E6CC;            /* one parchment tone for the whole page */
+  --paper:#FBF6EA;            /* slightly lighter cards */
+  --ink:#3C2917;             /* dark, legible body ink */
+  --ink-soft:#6E5636;
+  --leaf:#5C7349;
+  --shadow:rgba(60,41,23,.16);
+  --frame-inset:13px;
+  --maxw:1060px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ---- ONE consistent parchment texture across the whole page ---- */
+body{
+  margin:0;
+  font-family:"EB Garamond",Georgia,serif;
+  color:var(--ink);
+  font-size:19px; line-height:1.72;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+  background-color:var(--parch);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)' opacity='0.06'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='q'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23q)' opacity='0.05'/%3E%3C/svg%3E");
+  background-attachment:fixed;
+}
+img{max-width:100%;display:block}
+
+/* gold frame signature */
+.frame{position:fixed;inset:var(--frame-inset);border:1.5px solid var(--gold);
+  outline:4px solid var(--parch);outline-offset:-6px;
+  box-shadow:inset 0 0 0 1px rgba(176,138,62,.4);pointer-events:none;z-index:50;border-radius:2px}
+.frame::after{content:"";position:absolute;inset:4px;border:.5px solid rgba(176,138,62,.5)}
+@media (max-width:600px){:root{--frame-inset:7px}}
+
+/* nav — centered, no monogram */
+.nav{position:sticky;top:0;z-index:40;background:rgba(241,230,204,.82);backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(176,138,62,.34)}
+.nav-inner{max-width:var(--maxw);margin:0 auto;display:flex;justify-content:center;gap:clamp(14px,4vw,40px);
+  flex-wrap:wrap;padding:13px clamp(14px,4vw,30px)}
+.nav-inner a{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);
+  text-decoration:none;font-weight:600;padding:3px 0;border-bottom:1.5px solid transparent;transition:color .25s,border-color .25s}
+.nav-inner a:hover,.nav-inner a:focus-visible{color:var(--oxblood);border-color:var(--gold)}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+.section{padding:clamp(56px,9vw,108px) 0}
+.center{text-align:center}
+.eyebrow{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--oxblood-soft);font-weight:600;margin:0 0 16px}
+.section-title{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(34px,6.4vw,54px);
+  line-height:1.08;color:var(--oxblood);margin:0 0 10px;letter-spacing:.005em}
+.lead{font-size:clamp(18px,2.3vw,21px);color:var(--ink-soft);max-width:46ch;margin:14px auto 0}
+
+.flourish{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto 0;color:var(--gold)}
+.flourish .line{height:1px;width:min(96px,20vw);background:linear-gradient(90deg,transparent,var(--gold))}
+.flourish .line.r{background:linear-gradient(90deg,var(--gold),transparent)}
+.flourish svg{width:22px;height:22px;flex:none}
+
+/* hero */
+.hero{position:relative;text-align:center;padding:clamp(64px,14vw,128px) 0 clamp(42px,8vw,76px)}
+.hero .lotus{width:58px;height:58px;margin:0 auto 22px;color:var(--oxblood);opacity:.92}
+.hero .names{font-family:"Playfair Display",Georgia,serif;font-weight:600;color:var(--oxblood);
+  font-size:clamp(44px,11vw,96px);line-height:1.02;margin:0;letter-spacing:.01em}
+.hero .names .amp{font-style:italic;font-weight:500;color:var(--saffron-deep);font-size:.78em;padding:0 .12em}
+.hero .tag{font-style:italic;font-size:clamp(19px,3vw,26px);color:var(--ink);margin:20px auto 30px;max-width:24ch}
+.hero .when{font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--oxblood-soft);font-weight:600;margin:0}
+.hero .count{margin-top:16px;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+.hero .count b{color:var(--oxblood);font-weight:700}
+.scrollcue{margin-top:42px;display:inline-flex;color:var(--gold);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+/* story */
+.story-prose{max-width:60ch;margin:38px auto 0}
+.story-prose p{margin:0 0 18px;font-size:clamp(18px,2.2vw,20px)}
+.gallery{column-count:2;column-gap:12px;margin-top:46px}
+@media (min-width:760px){.gallery{column-count:3;column-gap:16px}}
+@media (min-width:1100px){.gallery{column-count:4;column-gap:16px}}
+.gallery figure{margin:0 0 12px;cursor:zoom-in;overflow:hidden;border-radius:4px;border:3px solid #fff;box-shadow:0 6px 20px var(--shadow);break-inside:avoid}
+@media (min-width:760px){.gallery figure{margin-bottom:16px}}
+.gallery img{width:100%;display:block;transition:transform .5s ease}
+.gallery figure:hover img{transform:scale(1.05)}
+
+/* celebrations — the actual invitation cards */
+.cards{display:flex;flex-direction:column;gap:clamp(20px,4vw,32px);margin-top:42px;align-items:center}
+.card{cursor:zoom-in;position:relative;transition:transform .4s;width:100%;max-width:760px}
+.card img{width:100%;border-radius:5px;box-shadow:0 12px 32px var(--shadow);border:1px solid rgba(176,138,62,.4)}
+.card .glyph{position:absolute;top:12px;right:12px;background:rgba(248,241,225,.92);color:var(--oxblood);
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);opacity:0;transition:opacity .3s}
+.card:hover{transform:translateY(-4px)} .card:hover .glyph{opacity:1}
+.card.feature{max-width:760px;margin:0 auto}
+
+/* schedule with map links */
+.sched{max-width:720px;margin:56px auto 0;border-top:1px solid rgba(176,138,62,.4)}
+.sched .row{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:space-between;
+  padding:20px 4px;border-bottom:1px solid rgba(176,138,62,.4)}
+.sched .left{flex:1 1 240px}
+.sched .nm{font-family:"Playfair Display",serif;font-weight:600;font-size:clamp(21px,3.4vw,26px);color:var(--oxblood);line-height:1.15}
+.sched .dt{color:var(--ink-soft);font-size:16px;letter-spacing:.02em;margin-top:3px}
+.sched .vn{font-style:italic;color:var(--ink-soft);font-size:15px;margin-top:2px}
+.maplink{display:inline-flex;align-items:center;gap:7px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+  font-weight:600;color:var(--oxblood);text-decoration:none;border:1px solid var(--gold);border-radius:999px;
+  padding:9px 16px;background:var(--paper);transition:background .25s,color .25s;white-space:nowrap}
+.maplink:hover,.maplink:focus-visible{background:var(--oxblood);color:var(--parch);border-color:var(--oxblood)}
+
+/* forms */
+.panel{background:var(--paper);border:1px solid rgba(176,138,62,.5);border-radius:6px;box-shadow:0 8px 28px var(--shadow);
+  padding:clamp(22px,5vw,40px);max-width:720px;margin:44px auto 0}
+.field{margin-bottom:20px}
+.field label{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--oxblood-soft);font-weight:600;margin-bottom:7px}
+.field .opt{color:var(--ink-soft);font-weight:400;text-transform:none;letter-spacing:0}
+.req{color:var(--saffron-deep)}
+.input,textarea.input{width:100%;font-family:inherit;font-size:18px;color:var(--ink);background:#fff;
+  border:1px solid rgba(176,138,62,.55);border-radius:4px;padding:12px 14px;transition:border-color .2s,box-shadow .2s}
+.input:focus,textarea.input:focus{outline:none;border-color:var(--saffron-deep);box-shadow:0 0 0 3px rgba(225,161,35,.22)}
+textarea.input{resize:vertical;min-height:84px;line-height:1.5}
+.evt{border:1px solid rgba(176,138,62,.45);border-radius:5px;padding:16px 16px 14px;margin-bottom:14px;background:#fff}
+.evt-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+.evt-nm{font-family:"Playfair Display",serif;font-weight:600;font-size:21px;color:var(--oxblood);line-height:1.15}
+.evt-dt{font-size:14px;color:var(--ink-soft);margin-top:3px}
+.toggle{display:inline-flex;border:1px solid var(--gold);border-radius:999px;overflow:hidden;flex:none}
+.toggle button{font-family:inherit;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;
+  border:none;background:transparent;color:var(--ink-soft);padding:9px 15px;cursor:pointer;transition:background .2s,color .2s}
+.toggle button[aria-pressed="true"]{background:var(--oxblood);color:#fff}
+.toggle button.no[aria-pressed="true"]{background:var(--ink-soft)}
+.party{display:flex;align-items:center;gap:14px;overflow:hidden;max-height:0;opacity:0;transition:max-height .35s,opacity .3s,margin-top .3s}
+.party.show{max-height:90px;opacity:1;margin-top:14px}
+.party .lbl{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--oxblood-soft);font-weight:600}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--gold);border-radius:999px}
+.stepper button{width:36px;height:36px;border:none;background:transparent;color:var(--oxblood);font-size:22px;cursor:pointer;display:grid;place-items:center}
+.stepper button:disabled{color:#c9bda3;cursor:not-allowed}
+.stepper .val{min-width:34px;text-align:center;font-size:19px;font-weight:600;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:"EB Garamond",serif;font-size:16px;font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;cursor:pointer;background:var(--oxblood);color:var(--parch);
+  border:1px solid var(--oxblood);padding:14px 30px;border-radius:999px;transition:transform .2s,background .25s,box-shadow .25s;
+  box-shadow:0 6px 18px rgba(122,42,28,.28)}
+.btn:hover{background:#651f13;transform:translateY(-2px);box-shadow:0 10px 24px rgba(122,42,28,.34)}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+.btn.full{width:100%;margin-top:6px;padding:16px}
+.formnote{font-size:14px;color:var(--ink-soft);font-style:italic;text-align:center;margin:16px 0 0}
+.err{font-size:14px;margin-top:8px;min-height:1px;color:#9a2b1c}
+
+/* wishes wall — symmetric grid */
+.wall{display:grid;grid-template-columns:1fr;gap:16px;margin-top:40px}
+@media (min-width:620px){.wall{grid-template-columns:1fr 1fr}}
+@media (min-width:920px){.wall{grid-template-columns:1fr 1fr 1fr}}
+.wish{background:var(--paper);border:1px solid rgba(176,138,62,.45);border-radius:5px;padding:18px;box-shadow:0 5px 16px var(--shadow)}
+.wish .lotus-mini{color:var(--gold);width:18px;height:18px;margin-bottom:8px}
+.wish .msg{font-size:18px;line-height:1.5;color:var(--ink);font-style:italic}
+.wish .by{margin-top:12px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--oxblood);font-weight:600}
+.wall-empty{text-align:center;color:var(--ink-soft);font-style:italic;font-size:19px;margin-top:28px}
+
+/* footer */
+.footer{text-align:center;padding:clamp(48px,8vw,80px) 0 clamp(40px,7vw,60px);border-top:1px solid rgba(176,138,62,.4)}
+.footer .fnames{font-family:"Playfair Display",serif;font-weight:600;font-size:clamp(30px,6vw,42px);color:var(--oxblood)}
+.footer .fam{font-style:italic;color:var(--ink-soft);margin:14px auto 0;max-width:46ch;font-size:16px}
+.footer .made{margin-top:22px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft)}
+
+/* music toggle */
+.music{position:fixed;z-index:60;right:calc(var(--frame-inset) + 14px);bottom:calc(var(--frame-inset) + 14px);
+  width:52px;height:52px;border-radius:50%;border:1px solid var(--gold);background:var(--oxblood);color:var(--parch);
+  display:none;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(122,42,28,.32);transition:transform .2s,background .25s}
+.music:hover{transform:translateY(-2px) scale(1.04);background:#651f13}
+.music svg{width:22px;height:22px}
+.music .eq{display:none} .music.playing .eq{display:block} .music.playing .note{display:none}
+
+/* thank-you overlay */
+.thanks{position:fixed;inset:0;z-index:80;background:var(--parch);display:none;place-items:center;text-align:center;padding:30px;overflow-y:auto}
+.thanks.show{display:grid;animation:fade .6s ease}
+.thanks .inner{max-width:560px}
+.thanks .lotus{width:66px;height:66px;margin:0 auto 18px;color:var(--oxblood)}
+.thanks h2{font-family:"Playfair Display",serif;font-weight:600;font-size:clamp(36px,8vw,58px);color:var(--oxblood);margin:0 0 8px}
+.thanks .msg{font-size:clamp(18px,3vw,22px);color:var(--ink);margin:12px 0 6px}
+.thanks .who{font-style:italic;color:var(--ink-soft);font-size:18px}
+.thanks .joined{margin:24px auto 0;max-width:420px}
+.thanks .joined .t{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--oxblood-soft);font-weight:600;margin-bottom:10px}
+.thanks .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.thanks .chip{font-size:14px;color:var(--oxblood);border:1px solid var(--gold);border-radius:999px;padding:6px 14px;background:var(--paper)}
+.thanks .btn{margin-top:30px}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(40,22,12,.92);display:none;align-items:center;justify-content:center;padding:24px}
+.lightbox.show{display:flex;animation:fade .3s ease}
+.lightbox img{max-width:96vw;max-height:90vh;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lightbox .close{position:absolute;top:calc(var(--frame-inset) + 10px);right:calc(var(--frame-inset) + 10px);width:46px;height:46px;
+  border-radius:50%;border:1px solid var(--gold-light);background:rgba(248,241,225,.12);color:var(--parch);font-size:24px;cursor:pointer;display:grid;place-items:center}
+.lightbox .arrow{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;
+  border:1px solid var(--gold-light);background:rgba(248,241,225,.1);color:var(--parch);font-size:26px;cursor:pointer;display:grid;place-items:center}
+.lightbox .prev{left:14px}.lightbox .next{right:14px}
+@media (max-width:600px){.lightbox .arrow{width:42px;height:42px}}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.scrollcue{animation:none}*{transition-duration:.001ms !important}}
+:focus-visible{outline:2px solid var(--saffron-deep);outline-offset:3px;border-radius:3px}
+</style>
+</head>
+<body>
+<div class="frame" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a href="#story">Our Story</a>
+    <a href="#celebrations">Celebrations</a>
+    <a href="#rsvp">RSVP</a>
+    <a href="#wishes">Wishes</a>
+  </div>
+</nav>
+
+<main id="top">
+<header class="hero wrap">
+  <svg class="lotus reveal" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+    <path d="M50 14c0 14-9 22-9 30 0 6 4 10 9 10s9-4 9-10c0-8-9-16-9-30Z"/>
+    <path d="M50 54c-7-9-19-11-27-9 3 9 13 16 27 16"/><path d="M50 54c7-9 19-11 27-9-3 9-13 16-27 16"/>
+    <path d="M50 54c-12-5-25-2-33 5 7 7 21 9 33 3"/><path d="M50 54c12-5 25-2 33 5-7 7-21 9-33 3"/>
+    <path d="M28 74c8 6 14 6 22 6s14 0 22-6"/>
+  </svg>
+  <h1 class="names reveal">Trishna<span class="amp">&amp;</span>Rohit</h1>
+  <p class="tag reveal">Nine years as buddies. A lifetime to go.</p>
+  <p class="when reveal">Sunday · 30 August 2026 · Chennai</p>
+  <p class="count reveal" id="countdown"></p>
+  <a href="#story" class="scrollcue reveal" aria-label="Scroll to our story">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+  </a>
+</header>
+
+<section class="section" id="story">
+  <div class="wrap center">
+    <p class="eyebrow reveal">Nine years in the making</p>
+    <h2 class="section-title reveal">Our Story</h2>
+    <div class="flourish reveal"><span class="line"></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c0 5-3 7-3 10a3 3 0 006 0c0-3-3-5-3-10Z"/><circle cx="12" cy="16" r="2.5"/></svg><span class="line r"></span></div>
+  </div>
+  <div class="wrap">
+    <div class="story-prose reveal">
+      <p>Nine years ago, at our very first jobs, destiny tried to introduce us.</p>
+      <p>A shy, traditional Tamil boy spotted a lift full of girls, panicked, and sprinted past it. One of those girls — a spirited half-Malayali, half-Bengali who never hesitated to speak her mind — watched him run and immediately declared, “Eww, I'm never talking to this person.” As fate would have it, she was very wrong.</p>
+      <p>A little later, we found ourselves working for the same client. What started as casual conversations slowly turned into friendship. Somewhere between endless chats, shared laughter, and being there for each other through life's ups and downs, something special began to grow.</p>
+      <p>His quiet care made her feel seen. Her childlike joy made him fall in love.</p>
+      <p>Then came a twist. He left the company — but distance only helped us realize what we had been avoiding all along: that we had never been just friends.</p>
+      <p>For years, we called each other “Buddy.”</p>
+      <p>Today, our families will happily confirm that we are still very much the same two kids we always were. The only difference is that now, we're getting married.</p>
+      <p>So come celebrate with us as two best friends begin their greatest adventure yet — being buddies for life.</p>
+    </div>
+    <div class="gallery reveal" id="gallery">
+      <figure><img src="assets/story3.jpg" alt="Trishna and Rohit on heritage steps" loading="lazy"></figure>
+      <figure><img src="assets/story5.jpg" alt="Trishna and Rohit laughing at a celebration" loading="lazy"></figure>
+      <figure><img src="assets/story1.jpg" alt="Trishna and Rohit in formal wear, laughing" loading="lazy"></figure>
+      <figure><img src="assets/story4.jpg" alt="A selfie of Trishna and Rohit" loading="lazy"></figure>
+      <figure><img src="assets/story2.jpg" alt="Trishna and Rohit on the beach, black and white" loading="lazy"></figure>
+      <figure><img src="assets/story8.jpg" alt="Trishna and Rohit during Holi with a dog" loading="lazy"></figure>
+      <figure><img src="assets/story6.jpg" alt="Trishna and Rohit amid greenery" loading="lazy"></figure>
+      <figure><img src="assets/story7.jpg" alt="Trishna and Rohit sharing a hug" loading="lazy"></figure>
+      <figure><img src="assets/story10.jpg" alt="A close-up smiling selfie" loading="lazy"></figure>
+      <figure><img src="assets/story9.jpg" alt="Trishna and Rohit at the beach" loading="lazy"></figure>
+      <figure><img src="assets/story11.jpg" alt="Trishna and Rohit dressed up in a garden" loading="lazy"></figure>
+      <figure><img src="assets/story12.jpg" alt="Trishna and Rohit dressed up indoors" loading="lazy"></figure>
+      <figure><img src="assets/story13.jpg" alt="Trishna and Rohit laughing together in green attire" loading="lazy"></figure>
+      <figure><img src="assets/story14.jpg" alt="Trishna and Rohit posing together at a celebration" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="celebrations">
+  <div class="wrap center">
+    <p class="eyebrow reveal">28 – 30 August 2026 · Chennai</p>
+    <h2 class="section-title reveal">The Celebrations</h2>
+    <div class="flourish reveal"><span class="line"></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c0 5-3 7-3 10a3 3 0 006 0c0-3-3-5-3-10Z"/><circle cx="12" cy="16" r="2.5"/></svg><span class="line r"></span></div>
+  </div>
+  <div class="wrap">
+    <div class="cards" id="cards">
+      <div class="card feature reveal" data-full="assets/card1.jpg"><img src="assets/card1.jpg" alt="Wedding invitation — Trishna & Rohit"><span class="glyph">⤢</span></div>
+      <div class="card reveal" data-full="assets/card2.jpg"><img src="assets/card2.jpg" alt="Cocktail Sangeet invitation"><span class="glyph">⤢</span></div>
+      <div class="card reveal" data-full="assets/card3.jpg"><img src="assets/card3.jpg" alt="Vratham and Nichyadartham invitation"><span class="glyph">⤢</span></div>
+      <div class="card reveal" data-full="assets/card4.jpg"><img src="assets/card4.jpg" alt="Reception invitation"><span class="glyph">⤢</span></div>
+      <div class="card reveal" data-full="assets/card5.jpg"><img src="assets/card5.jpg" alt="Muhurtham invitation"><span class="glyph">⤢</span></div>
+    </div>
+    <div class="sched reveal" id="schedule"></div>
+  </div>
+</section>
+
+<section class="section" id="rsvp">
+  <div class="wrap center">
+    <p class="eyebrow reveal">Kindly respond by 10 August 2026</p>
+    <h2 class="section-title reveal">RSVP</h2>
+    <div class="flourish reveal"><span class="line"></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c0 5-3 7-3 10a3 3 0 006 0c0-3-3-5-3-10Z"/><circle cx="12" cy="16" r="2.5"/></svg><span class="line r"></span></div>
+    <p class="lead reveal">Let us know which celebrations you'll join, and how many seats to keep.</p>
+  </div>
+  <div class="wrap">
+    <div class="panel reveal">
+      <div class="field"><label for="g-name">Your name <span class="req">*</span></label>
+        <input class="input" id="g-name" type="text" autocomplete="name" placeholder="First and last name" /></div>
+      <div class="field"><label for="g-phone">Phone / WhatsApp <span class="req">*</span></label>
+        <input class="input" id="g-phone" type="tel" autocomplete="tel" placeholder="So we can reach you" /></div>
+      <div class="field"><label for="g-email">Email <span class="opt">(optional)</span></label>
+        <input class="input" id="g-email" type="email" autocomplete="email" placeholder="name@email.com" /></div>
+      <div class="field"><label style="margin-bottom:12px">Which celebrations will you join?</label>
+        <div id="rsvp-events"></div></div>
+      <div class="field"><label for="g-note">A note for us <span class="opt">(dietary needs, travel, anything)</span></label>
+        <textarea class="input" id="g-note" placeholder="Anything you'd like us to know"></textarea></div>
+      <div class="err" id="rsvp-err" role="alert"></div>
+      <button class="btn full" id="rsvp-submit" type="button">Send my RSVP</button>
+      <p class="formnote">Your reply goes straight to the couple. You can RSVP again to update it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="wishes">
+  <div class="wrap center">
+    <p class="eyebrow reveal">From your heart to theirs</p>
+    <h2 class="section-title reveal">Wishes &amp; Blessings</h2>
+    <div class="flourish reveal"><span class="line"></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c0 5-3 7-3 10a3 3 0 006 0c0-3-3-5-3-10Z"/><circle cx="12" cy="16" r="2.5"/></svg><span class="line r"></span></div>
+    <p class="lead reveal">Leave a blessing for the buddies — we'll treasure every one.</p>
+  </div>
+  <div class="wrap">
+    <div class="panel reveal" style="margin-bottom:8px">
+      <div class="field"><label for="w-name">Your name <span class="req">*</span></label>
+        <input class="input" id="w-name" type="text" placeholder="Who is this from?" /></div>
+      <div class="field"><label for="w-msg">Your wish <span class="req">*</span></label>
+        <textarea class="input" id="w-msg" placeholder="Write something for Trishna & Rohit"></textarea></div>
+      <div class="err" id="wish-err" role="alert"></div>
+      <button class="btn full" id="wish-submit" type="button">Share my wish</button>
+    </div>
+    <div class="wall" id="wall"></div>
+    <p class="wall-empty" id="wall-empty">Be the first to leave a wish for the couple.</p>
+  </div>
+</section>
+</main>
+
+<footer class="footer wrap">
+  <p class="fnames">Trishna &amp; Rohit</p>
+  <p class="fam">Trishna, daughter of (Late) Udayan Bhattacharya &amp; Hemlatha Bhattacharya &nbsp;·&nbsp; Rohit, son of A.V. Krishnan &amp; Vijayalakshmi Krishnan</p>
+  <p class="made">Made with love · Chennai · August 2026</p>
+</footer>
+
+<button class="music" id="music" type="button" aria-label="Play music" title="Play music">
+  <svg class="note" viewBox="0 0 24 24" fill="currentColor"><path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.6"/><circle cx="16.5" cy="16" r="2.6"/></svg>
+  <svg class="eq" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="3" height="16" rx="1"/><rect x="16" y="4" width="3" height="16" rx="1"/></svg>
+</button>
+
+<div class="thanks" id="thanks" role="dialog" aria-modal="true" aria-labelledby="thanks-h">
+  <div class="inner">
+    <svg class="lotus" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <path d="M50 14c0 14-9 22-9 30 0 6 4 10 9 10s9-4 9-10c0-8-9-16-9-30Z"/>
+      <path d="M50 54c-7-9-19-11-27-9 3 9 13 16 27 16"/><path d="M50 54c7-9 19-11 27-9-3 9-13 16-27 16"/>
+      <path d="M50 54c-12-5-25-2-33 5 7 7 21 9 33 3"/><path d="M50 54c12-5 25-2 33 5-7 7-21 9-33 3"/>
+      <path d="M28 74c8 6 14 6 22 6s14 0 22-6"/>
+    </svg>
+    <h2 id="thanks-h">Thank you</h2>
+    <p class="msg" id="thanks-msg">Thank you for being part of our big union.</p>
+    <p class="who">We can't wait to celebrate with you. — Trishna &amp; Rohit</p>
+    <div class="joined" id="thanks-joined" hidden><p class="t">You're joining us for</p><div class="chips" id="thanks-chips"></div></div>
+    <button class="btn" id="thanks-close" type="button">Back to the celebration</button>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Invitation viewer">
+  <button class="close" id="lb-close" aria-label="Close">✕</button>
+  <button class="arrow prev" id="lb-prev" aria-label="Previous">‹</button>
+  <img id="lb-img" src="" alt="" />
+  <button class="arrow next" id="lb-next" aria-label="Next">›</button>
+</div>
+
+<script>
+const CONFIG = { GAS_URL: "PASTE_YOUR_GOOGLE_APPS_SCRIPT_URL_HERE" };
+function isConfigured(){ return /^https?:\/\//.test(CONFIG.GAS_URL) && !CONFIG.GAS_URL.includes("PASTE_YOUR"); }
+
+const EVENTS = [
+  {id:"sangeet",   name:"Cocktail Sangeet",        dt:"Fri, 28 Aug · 7:00 PM",         venue:"TNGF Club House (New)",                                map:"TNGF Club House Chennai"},
+  {id:"vratham",   name:"Vratham & Nichyadartham", dt:"Sat, 29 Aug · 8:00 & 11:00 AM", venue:"Mayor Ramanathan Centre · Valliammai Hall, 2nd Floor", map:"Mayor Ramanathan Centre Chennai"},
+  {id:"reception", name:"Reception",               dt:"Sat, 29 Aug · 6:30 PM",         venue:"Mayor Ramanathan Centre · Valliammai Hall, 2nd Floor", map:"Mayor Ramanathan Centre Chennai"},
+  {id:"muhurtham", name:"Muhurtham",               dt:"Sun, 30 Aug · 9:20 – 10:20 AM", venue:"Mayor Ramanathan Centre · Valliammai Hall, 2nd Floor", map:"Mayor Ramanathan Centre Chennai"}
+];
+const mapsUrl = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+
+/* countdown */
+(function(){
+  const target = new Date("2026-08-30T09:20:00+05:30"), el = $("#countdown");
+  const days = Math.ceil((target - new Date())/86400000);
+  el.innerHTML = days > 1 ? `<b>${days}</b> days to go` : (days===1 ? "<b>1</b> day to go" : "Today's the day");
+})();
+
+/* schedule + map links */
+(function(){
+  const sched = $("#schedule");
+  EVENTS.forEach(e=>{
+    const row = document.createElement("div"); row.className="row";
+    row.innerHTML = `<div class="left"><div class="nm">${e.name}</div><div class="dt">${e.dt}</div><div class="vn">${e.venue}</div></div>
+      <a class="maplink" href="${mapsUrl(e.map)}" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        View map</a>`;
+    sched.appendChild(row);
+  });
+})();
+
+/* RSVP rows */
+const rsvpState = {};
+(function(){
+  const host = $("#rsvp-events");
+  EVENTS.forEach(e=>{
+    rsvpState[e.id] = { attending:null, count:1 };
+    const w = document.createElement("div"); w.className="evt";
+    w.innerHTML = `<div class="evt-head"><div><div class="evt-nm">${e.name}</div><div class="evt-dt">${e.dt}</div></div>
+      <div class="toggle" role="group" aria-label="${e.name} attendance">
+        <button type="button" data-ev="${e.id}" data-val="yes" aria-pressed="false">Joining</button>
+        <button type="button" class="no" data-ev="${e.id}" data-val="no" aria-pressed="false">Can't make it</button></div></div>
+      <div class="party" id="party-${e.id}"><span class="lbl">Seats (including you)</span>
+        <div class="stepper"><button type="button" data-step="-1" data-ev="${e.id}" aria-label="Fewer">–</button>
+        <span class="val" id="val-${e.id}">1</span>
+        <button type="button" data-step="1" data-ev="${e.id}" aria-label="More">+</button></div></div>`;
+    host.appendChild(w);
+  });
+  host.addEventListener("click", ev=>{
+    const t = ev.target.closest("button"); if(!t) return;
+    const id = t.dataset.ev;
+    if(t.dataset.val){
+      const val=t.dataset.val; rsvpState[id].attending=val;
+      t.parentElement.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.val===val?"true":"false"));
+      $("#party-"+id).classList.toggle("show", val==="yes");
+    } else if(t.dataset.step){
+      rsvpState[id].count = Math.min(20, Math.max(1, rsvpState[id].count + parseInt(t.dataset.step,10)));
+      $("#val-"+id).textContent = rsvpState[id].count;
+    }
+  });
+})();
+
+function postToSheet(payload){
+  if(!isConfigured()) return Promise.resolve({local:true});
+  return fetch(CONFIG.GAS_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)})
+    .then(()=>({sent:true})).catch(()=>({sent:false}));
+}
+
+$("#rsvp-submit").addEventListener("click", async function(){
+  const err=$("#rsvp-err"); err.textContent="";
+  const name=$("#g-name").value.trim(), phone=$("#g-phone").value.trim();
+  if(!name){ err.textContent="Please add your name."; $("#g-name").focus(); return; }
+  if(!phone){ err.textContent="Please add a phone number so we can reach you."; $("#g-phone").focus(); return; }
+  if(!EVENTS.some(e=>rsvpState[e.id].attending)){ err.textContent="Please choose ‘Joining’ or ‘Can't make it’ for at least one celebration."; return; }
+  const btn=this; btn.disabled=true; const old=btn.textContent; btn.textContent="Sending…";
+  const payload={type:"rsvp",ts:new Date().toISOString(),name,phone,email:$("#g-email").value.trim(),note:$("#g-note").value.trim()};
+  EVENTS.forEach(e=>{ const s=rsvpState[e.id];
+    payload[e.id]= s.attending==="yes"?"Yes":(s.attending==="no"?"No":"");
+    payload[e.id+"_count"]= s.attending==="yes"?s.count:0; });
+  await postToSheet(payload);
+  btn.disabled=false; btn.textContent=old;
+  showThanks(name, EVENTS.filter(e=>rsvpState[e.id].attending==="yes"));
+});
+
+function showThanks(name, joining){
+  $("#thanks-msg").textContent = `Thank you, ${name.split(" ")[0]}, for being part of our big union.`;
+  const box=$("#thanks-joined"), chips=$("#thanks-chips");
+  if(joining && joining.length){ chips.innerHTML=""; joining.forEach(e=>{const c=document.createElement("span");c.className="chip";c.textContent=e.name;chips.appendChild(c);}); box.hidden=false; }
+  else box.hidden=true;
+  $("#thanks").classList.add("show"); document.body.style.overflow="hidden";
+}
+$("#thanks-close").addEventListener("click", ()=>{ $("#thanks").classList.remove("show"); document.body.style.overflow=""; window.scrollTo({top:0,behavior:"smooth"}); });
+
+/* wishes */
+let localWishes=[];
+function renderWishes(list){
+  const wall=$("#wall"), empty=$("#wall-empty"); wall.innerHTML="";
+  if(!list || !list.length){ empty.style.display="block"; return; }
+  empty.style.display="none";
+  list.forEach(w=>{ const d=document.createElement("div"); d.className="wish";
+    d.innerHTML=`<svg class="lotus-mini" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c0 5-3 7-3 10a3 3 0 006 0c0-3-3-5-3-10Z"/><circle cx="12" cy="16" r="2.5"/></svg><div class="msg"></div><div class="by"></div>`;
+    d.querySelector(".msg").textContent="“"+(w.message||"")+"”"; d.querySelector(".by").textContent="— "+(w.name||"A well-wisher"); wall.appendChild(d); });
+}
+function loadWishes(){
+  if(!isConfigured()){ renderWishes(localWishes); return; }
+  const cb="__wishesCb_"+Date.now(), s=document.createElement("script");
+  window[cb]=function(data){ try{ renderWishes((data&&data.wishes)||[]); }catch(e){ renderWishes(localWishes); } delete window[cb]; s.remove(); };
+  s.onerror=()=>{ renderWishes(localWishes); s.remove(); };
+  s.src=CONFIG.GAS_URL+"?action=wishes&callback="+cb+"&t="+Date.now(); document.body.appendChild(s);
+}
+$("#wish-submit").addEventListener("click", async function(){
+  const err=$("#wish-err"); err.textContent=""; err.style.color="";
+  const name=$("#w-name").value.trim(), msg=$("#w-msg").value.trim();
+  if(!name){ err.textContent="Please add your name."; $("#w-name").focus(); return; }
+  if(!msg){ err.textContent="Please write a wish."; $("#w-msg").focus(); return; }
+  const btn=this; btn.disabled=true; const old=btn.textContent; btn.textContent="Sending…";
+  await postToSheet({type:"wish",ts:new Date().toISOString(),name,message:msg});
+  localWishes.unshift({name,message:msg}); renderWishes(localWishes);
+  $("#w-name").value=""; $("#w-msg").value="";
+  btn.disabled=false; btn.textContent=old;
+  err.style.color="var(--leaf)"; err.textContent="Thank you — your wish has been shared.";
+  setTimeout(()=>{ err.textContent=""; err.style.color=""; },4000);
+  setTimeout(loadWishes,1500);
+});
+loadWishes();
+
+/* lightbox (cards + gallery) */
+(function(){
+  const cards=$$("#cards .card"), lb=$("#lightbox"), img=$("#lb-img");
+  const srcs=cards.map(c=>c.dataset.full), alts=cards.map(c=>c.querySelector("img").alt);
+  let idx=0;
+  function open(i){ idx=i; img.src=srcs[i]; img.alt=alts[i]; lb.classList.add("show"); document.body.style.overflow="hidden"; }
+  function close(){ lb.classList.remove("show"); document.body.style.overflow=""; }
+  function go(d){ idx=(idx+d+srcs.length)%srcs.length; img.src=srcs[idx]; img.alt=alts[idx]; }
+  cards.forEach((c,i)=>{ c.tabIndex=0; c.setAttribute("role","button");
+    c.addEventListener("click",()=>open(i)); c.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){e.preventDefault();open(i);} }); });
+  $("#lb-close").addEventListener("click",close); $("#lb-prev").addEventListener("click",()=>go(-1)); $("#lb-next").addEventListener("click",()=>go(1));
+  lb.addEventListener("click",e=>{ if(e.target===lb) close(); });
+  document.addEventListener("keydown",e=>{ if(!lb.classList.contains("show"))return; if(e.key==="Escape")close(); if(e.key==="ArrowLeft")go(-1); if(e.key==="ArrowRight")go(1); });
+  $$("#gallery figure").forEach(fig=>fig.addEventListener("click",()=>{ const im=fig.querySelector("img"); img.src=im.src; img.alt=im.alt; lb.classList.add("show"); document.body.style.overflow="hidden"; }));
+})();
+
+/* background music — needs assets/music.mp3 (your own copy of the song) */
+(function(){
+  const btn=$("#music"); const audio=new Audio("assets/music.mp3"); audio.loop=true; audio.preload="metadata"; audio.volume=0.7;
+  audio.addEventListener("loadedmetadata",()=>{ btn.style.display="grid"; });
+  audio.addEventListener("error",()=>{ btn.style.display="none"; });
+  function play(){ audio.play().then(()=>{ btn.classList.add("playing"); btn.setAttribute("aria-label","Pause music"); }).catch(()=>{}); }
+  function pause(){ audio.pause(); btn.classList.remove("playing"); btn.setAttribute("aria-label","Play music"); }
+  btn.addEventListener("click",()=>{ audio.paused ? play() : pause(); });
+  // start on first interaction (allowed by browsers); harmless if file missing
+  function first(){ play(); window.removeEventListener("pointerdown",first); }
+  window.addEventListener("pointerdown",first,{once:true});
+})();
+
+/* reveal on scroll */
+(function(){
+  const io=new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } }); },{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+  $$(".reveal").forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>
